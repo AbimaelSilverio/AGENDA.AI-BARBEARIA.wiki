@@ -1,3 +1,5 @@
+O Projeto BarbeTech tem como objetivo desenvolver de um sistema de gestão e agendamento online para barbearias, com recursos para organização da agenda, agendamento de clientes e controle financeiro básico.
+
 # 2. Revisão Sistemática de Literatura
 
 ## 2.1 Lista de Termos e Sinônimos
