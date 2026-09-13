@@ -1,71 +1,55 @@
-O Projeto BarbeTech tem como objetivo desenvolver de um sistema de gestão e agendamento online para barbearias, com recursos para organização da agenda, agendamento de clientes e controle financeiro básico.
+O Projeto Agenta.Ai Barber tem como objetivo desenvolver de um sistema de gestão e agendamento online para barbearias, com recursos para organização da agenda, agendamento de clientes e controle financeiro básico.
 
-# 2. Revisão Sistemática de Literatura
+# Revisão Sistemática de Literatura
 
-## 2.1 Lista de Termos e Sinônimos
+## 1.Lista de Termos e Sinônimos
 
 | Termo | Sinônimos |
 |---|---|
-| [Sistema de agendamento para barbearias] | [Plataforma de reservas para serviços de barbearia, Sistema de marcação de horários em barbearias] |
-| [Termo 2] | [Sinônimo 1, Sinônimo 2] |
+| Sistema de agendamento para barbearias | Plataforma de reservas para serviços de barbearia e Sistema de marcação de horários em barbearias|
+| Software de barbearia| Aplicativo para barbearia, Sistema de gerenciamento de barbearia e Sistema de gestão para barbearia|
 | [Termo 3] | [Sinônimo 1, Sinônimo 2] |
 | [Termo 4] | [Sinônimo 1, Sinônimo 2] |
 | [Termo 5] | [Sinônimo 1, Sinônimo 2] |
 
 ---
 
-## 2.2 String de Busca
-
-### String principal
-
-`[Inserir string de busca]`
-
-### Bases de Dados Pesquisadas
+## 2.String de Busca
 
 | Base de Dados | String de Busca | Quantidade de Resultados |
 |---|---|---:|
-| [Google academico] | ("sistema de agendamento" OR "marcação de horários" OR "plataforma de reservas") AND (barbearia OR barbershop) |
-| [Base 2] | [String utilizada] | [Quantidade] |
-| [Base 3] | [String utilizada] | [Quantidade] |
-| [Base 4] | [String utilizada] | [Quantidade] |
+| Google academico | ("sistema de agendamento" OR "marcação de horários" OR "plataforma de reservas") AND (barbearia OR barbershop) |
+| Google Acadêmico | ("software de barbearia" OR "aplicativo para barbearia" OR "sistema de gerenciamento de barbearia" OR "sistema de gestão para barbearia") AND (barbearia OR barbershop)
+| [Base 3] | [String utilizada] 
+| [Base 4] | [String utilizada] 
 
 ---
 
-## 2.3 Critérios de Inclusão
+## 3.Critérios de Inclusão
 
 Os seguintes critérios serão utilizados para selecionar os artigos:
 
-- [Estudo publicados entre 2020 e 2026]
-- [Critério de inclusão 2]
+- Estudo publicados entre 2020 e 2026;
+- Estudos que abordem sistemas de agendamento, gerenciamento ou gestão de serviços;
 - [Critério de inclusão 3]
 - [Critério de inclusão 4]
 - [Critério de inclusão 5]
 
-### Quantidade após os critérios de inclusão
-
-**Quantidade de artigos:** [Quantidade]
-
 ---
 
-## 2.4 Critérios de Exclusão
+## 4.Critérios de Exclusão
 
 Os seguintes critérios serão utilizados para excluir os artigos:
 
-- [Estudo sem relaçao com agendamento, gestao de servico, usabilidade ou relatorios]
-- [Critério de exclusão 2]
+- Estudo sem relaçao com agendamento, gestao de servico, usabilidade ou relatorios;
+- Estudos publicados fora do período de 2020 a 2026;
 - [Critério de exclusão 3]
 - [Critério de exclusão 4]
 - [Critério de exclusão 5]
 
-### Quantidade após os critérios de exclusão
-
-**Quantidade de artigos:** [Quantidade]
-
 ---
 
-# 3. Questões de Qualidade e Ranking dos Artigos
-
-## 3.1 Questões de Qualidade
+# 5. Questões de Qualidade e Ranking dos Artigos
 
 | Código | Questão |
 |---|---|
@@ -83,7 +67,7 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 
 ---
 
-## 3.2 Ranking dos Artigos
+## 5.1 Ranking dos Artigos
 
 | Ranking | Artigo | Q1 | Q2 | Q3 | Q4 | Q5 | Pontuação | Link |
 |---:|---|---:|---:|---:|---:|---:|---:|---|
@@ -100,7 +84,7 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 
 ---
 
-# 4. Resumo dos Artigos Lidos
+# 6. Resumo dos Artigos Lidos
 
 ## Artigo 1 – [Título]
 
@@ -180,6 +164,6 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 
 ---
 
-# 5. Considerações Finais
+# 7. Considerações Finais
 
 [Apresentar uma breve conclusão sobre a revisão sistemática, destacando os principais conhecimentos encontrados e sua importância para o desenvolvimento do projeto.
