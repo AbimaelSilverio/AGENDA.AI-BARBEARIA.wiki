@@ -8,7 +8,7 @@ O Projeto Agenta.Ai Barber tem como objetivo desenvolver de um sistema de gestã
 |---|---|
 | Sistema de agendamento para barbearias | Plataforma de reservas para serviços de barbearia e Sistema de marcação de horários em barbearias|
 | Software de barbearia| Aplicativo para barbearia, Sistema de gerenciamento de barbearia e Sistema de gestão para barbearia|
-| Gestão de dados de barbearia → Gerenciamento de informações de clientes, profissionais, serviços e agendamentos.
+| Gestão de dados de barbearia | Gerenciamento de informações de clientes, profissionais, serviços e agendamentos.
 | [Termo 4] | [Sinônimo 1, Sinônimo 2] |
 | [Termo 5] | [Sinônimo 1, Sinônimo 2] |
 
@@ -20,7 +20,7 @@ O Projeto Agenta.Ai Barber tem como objetivo desenvolver de um sistema de gestã
 |---|---|---:|
 | Google academico | ("sistema de agendamento" OR "marcação de horários" OR "plataforma de reservas") AND (barbearia OR barbershop) |
 | Google Acadêmico | ("software de barbearia" OR "aplicativo para barbearia" OR "sistema de gerenciamento de barbearia" OR "sistema de gestão para barbearia") AND (barbearia OR barbershop)
-| Google Acadêmico [ ("gestão de dados" OR "gerenciamento de dados") AND (barbearia OR "serviços de barbearia") AND (clientes OR profissionais OR serviços OR agendamentos) AND ("banco de dados" OR "sistema de informação") ] 
+| Google Acadêmico | ("gestão de dados" OR "gerenciamento de dados") AND (barbearia OR "serviços de barbearia") AND (clientes OR profissionais OR serviços OR agendamentos) AND ("banco de dados" OR "sistema de informação") | 
 | [Base 4] | [String utilizada] 
 
 ---
