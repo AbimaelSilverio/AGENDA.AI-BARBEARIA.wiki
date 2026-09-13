@@ -8,7 +8,7 @@ O Projeto Agenta.Ai Barber tem como objetivo desenvolver de um sistema de gestã
 |---|---|
 | Sistema de agendamento para barbearias | Plataforma de reservas para serviços de barbearia e Sistema de marcação de horários em barbearias|
 | Software de barbearia| Aplicativo para barbearia, Sistema de gerenciamento de barbearia e Sistema de gestão para barbearia|
-| Gestão de profissionais| Controle de barbeiros; Gerenciamento de funcionários; Gestão de profissionais |
+| Gestão de dados de barbearia → Gerenciamento de informações de clientes, profissionais, serviços e agendamentos.
 | [Termo 4] | [Sinônimo 1, Sinônimo 2] |
 | [Termo 5] | [Sinônimo 1, Sinônimo 2] |
 
@@ -20,7 +20,7 @@ O Projeto Agenta.Ai Barber tem como objetivo desenvolver de um sistema de gestã
 |---|---|---:|
 | Google academico | ("sistema de agendamento" OR "marcação de horários" OR "plataforma de reservas") AND (barbearia OR barbershop) |
 | Google Acadêmico | ("software de barbearia" OR "aplicativo para barbearia" OR "sistema de gerenciamento de barbearia" OR "sistema de gestão para barbearia") AND (barbearia OR barbershop)
-| [Base 3] | [String utilizada] 
+| Google Acadêmico [ ("gestão de dados" OR "gerenciamento de dados") AND (barbearia OR "serviços de barbearia") AND (clientes OR profissionais OR serviços OR agendamentos) AND ("banco de dados" OR "sistema de informação") ] 
 | [Base 4] | [String utilizada] 
 
 ---
@@ -31,7 +31,7 @@ Os seguintes critérios serão utilizados para selecionar os artigos:
 
 - Estudo publicados entre 2020 e 2026;
 - Estudos que abordem sistemas de agendamento, gerenciamento ou gestão de serviços;
-- [Critério de inclusão 3]
+- Artigos relacionados à gestão de dados e bancos de dados aplicados a sistemas de informação.
 - [Critério de inclusão 4]
 - [Critério de inclusão 5]
 
@@ -43,7 +43,7 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 
 - Estudo sem relaçao com agendamento, gestao de servico, usabilidade ou relatorios;
 - Estudos publicados fora do período de 2020 a 2026;
-- [Critério de exclusão 3]
+- Artigos que não estejam relacionados à gestão de dados, bancos de dados ou sistemas de informação.
 - [Critério de exclusão 4]
 - [Critério de exclusão 5]
 
