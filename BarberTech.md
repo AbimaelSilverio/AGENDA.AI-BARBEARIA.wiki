@@ -6,7 +6,7 @@ O Projeto BarbeTech tem como objetivo desenvolver de um sistema de gestão e age
 
 | Termo | Sinônimos |
 |---|---|
-| [Termo 1] | [Sinônimo 1, Sinônimo 2] |
+| [Sistema de agendamento para barbearias] | [Plataforma de reservas para serviços de barbearia, Sistema de marcação de horários em barbearias] |
 | [Termo 2] | [Sinônimo 1, Sinônimo 2] |
 | [Termo 3] | [Sinônimo 1, Sinônimo 2] |
 | [Termo 4] | [Sinônimo 1, Sinônimo 2] |
@@ -24,7 +24,7 @@ O Projeto BarbeTech tem como objetivo desenvolver de um sistema de gestão e age
 
 | Base de Dados | String de Busca | Quantidade de Resultados |
 |---|---|---:|
-| [Base 1] | [String utilizada] | [Quantidade] |
+| [Google academico] | ("sistema de agendamento" OR "marcação de horários" OR "plataforma de reservas") AND (barbearia OR barbershop) |
 | [Base 2] | [String utilizada] | [Quantidade] |
 | [Base 3] | [String utilizada] | [Quantidade] |
 | [Base 4] | [String utilizada] | [Quantidade] |
@@ -35,7 +35,7 @@ O Projeto BarbeTech tem como objetivo desenvolver de um sistema de gestão e age
 
 Os seguintes critérios serão utilizados para selecionar os artigos:
 
-- [Critério de inclusão 1]
+- [Estudo publicados entre 2020 e 2026]
 - [Critério de inclusão 2]
 - [Critério de inclusão 3]
 - [Critério de inclusão 4]
@@ -51,7 +51,7 @@ Os seguintes critérios serão utilizados para selecionar os artigos:
 
 Os seguintes critérios serão utilizados para excluir os artigos:
 
-- [Critério de exclusão 1]
+- [Estudo sem relaçao com agendamento, gestao de servico, usabilidade ou relatorios]
 - [Critério de exclusão 2]
 - [Critério de exclusão 3]
 - [Critério de exclusão 4]
