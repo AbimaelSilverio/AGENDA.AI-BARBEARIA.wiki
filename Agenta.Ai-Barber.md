@@ -8,7 +8,7 @@ O Projeto Agenta.Ai Barber tem como objetivo desenvolver de um sistema de gestã
 |---|---|
 | Sistema de agendamento para barbearias | Plataforma de reservas para serviços de barbearia e Sistema de marcação de horários em barbearias|
 | Software de barbearia| Aplicativo para barbearia, Sistema de gerenciamento de barbearia e Sistema de gestão para barbearia|
-| [Termo 3] | [Sinônimo 1, Sinônimo 2] |
+| Gestão de profissionais | Controle de barbeiros; Gerenciamento de funcionários; Gestão de profissionais |
 | [Termo 4] | [Sinônimo 1, Sinônimo 2] |
 | [Termo 5] | [Sinônimo 1, Sinônimo 2] |
 
