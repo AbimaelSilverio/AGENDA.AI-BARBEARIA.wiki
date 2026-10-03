@@ -73,7 +73,7 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 |---:|---|---:|---:|---:|---:|---:|---:|---|
 | 1 | Artigo 1 – Sistema de Agendamento Online para uma Barbearia | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | Link: https://repositorio.ifb.edu.br/bitstreams/d7d0cb44-c8ef-4925-bb5c-008c2bf770cf/download |
 | 2 | Empreendedorismo em Barbearias: Uma Análise dos Processos de Inovação para Melhoria do Atendimento ao Cliente | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | Link: [Revista Ágora - UnC](https://www.periodicos.unc.br/index.php/agora/article/view/3735/2075)|
-| 3 | Desenvolvimento de um Sistema Agregador de Barbearias | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
+| 3 | | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
 | 4 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
 | 5 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
 | 6 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
