@@ -84,7 +84,7 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 
 ---
 
-# 6. Resumo dos Artigos Lidos
+6. Resumo dos Artigos Lidos
 
 Artigo 1 – Sistema de Agendamento Online para uma Barbearia
 
@@ -96,17 +96,21 @@ Base de dados:Repositório Institucional do Instituto Federal de Brasília (RI-I
 
 Link:https://repositorio.ifb.edu.br/bitstreams/d7d0cb44-c8ef-4925-bb5c-008c2bf770cf/download
 
-### Objetivo
-[Descrever o objetivo do artigo.]
+Objetivo
 
-### Metodologia
-[Descrever brevemente a metodologia utilizada.]
+Desenvolver e implementar um sistema web de agendamento online para uma barbearia que simplifique o processo de marcação de horários, elimine conflitos de agenda causados pelo método manual e melhore a gestão do tempo e do atendimento tanto para os clientes quanto para os profissionais.
 
-### Principais Resultados
-[Descrever os principais resultados encontrados.]
+Metodologia
 
-### Contribuição para o Projeto
-[Explicar como o artigo contribui para o desenvolvimento do BarberTech.]
+A pesquisa possui abordagem mista (qualitativa para o levantamento de requisitos junto ao proprietário e quantitativa para validação de métricas) e caráter exploratório. O desenvolvimento do software seguiu o padrão arquitetural Model-View-Controller (MVC) com o framework Django em Python, HTML5, CSS3, JavaScript (com biblioteca Chart.js para dashboards) e banco de dados SQLite3. Para validação, foram realizados testes de tempo de resposta HTTP e aplicação de questionário de usabilidade baseado nos critérios de Jakob Nielsen e na norma ISO 9241-11.
+
+Principal
+
+O sistema alcançou tempos de resposta HTTP inferiores a 1 segundo (média entre 0,04 e 0,30 segundos), garantindo alta fluidez de usabilidade. A atualização de disponibilidade em tempo real eliminou o choque de marcações e permitiu a geração de relatórios de desempenho via dashboards. A avaliação do cliente confirmou alto nível de satisfação em relação à facilidade de uso, velocidade e eficácia funcional do sistema.
+
+Contribuição para o Projeto
+
+O trabalho fornece uma referência direta de Engenharia de Software aplicável ao desenvolvimento da aplicação. Ele valida a eficiência da arquitetura MVC e do agendamento em tempo real, servindo de guia prático para a estruturação do banco de dados (DER e Diagrama de Classes), definição de requisitos funcionais de concorrência de horários e implementação de painéis/dashboards operacionais.
 
 ---
 
