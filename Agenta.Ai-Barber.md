@@ -72,7 +72,7 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 | Ranking | Artigo | Q1 | Q2 | Q3 | Q4 | Q5 | Pontuação | Link |
 |---:|---|---:|---:|---:|---:|---:|---:|---|
 | 1 | Artigo 1 – Sistema de Agendamento Online para uma Barbearia | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | Link: https://repositorio.ifb.edu.br/bitstreams/d7d0cb44-c8ef-4925-bb5c-008c2bf770cf/download |
-| 2 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
+| 2 | Empreendedorismo em Barbearias: Uma Análise dos Processos de Inovação para Melhoria do Atendimento ao Cliente | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | Link: [Revista Ágora - UnC](https://www.periodicos.unc.br/index.php/agora/article/view/3735/2075)|
 | 3 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
 | 4 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
 | 5 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
@@ -114,27 +114,23 @@ O trabalho fornece uma referência direta de Engenharia de Software aplicável a
 
 ---
 
-## Artigo 2 – [Título]
+Artigo 2 – Empreendedorismo em Barbearias: Uma Análise dos Processos de Inovação para Melhoria do Atendimento ao Cliente
 
-**Autores:** [Autores]
+Autores: Jonatas da Mota Sandes e Edi Carlos de Oliveira
 
-**Ano:** [Ano]
+Ano: 2023
 
-**Base de dados:** [Base]
+Base de dados: Revista Ágora / Google Académico (ISSN: 2237-9010)
 
-**Link:** [Link]
+Link: [Revista Ágora - UnC](https://www.periodicos.unc.br/index.php/agora/article/view/3735/2075)
 
-### Objetivo
-[Descrever o objetivo do artigo.]
+Objetivo: Analisar como os processos de inovação tecnológica e diferenciação de serviços impactam o atendimento e a gestão em barbearias modernas (barbershops).
 
-### Metodologia
-[Descrever brevemente a metodologia utilizada.]
+Metodologia: Pesquisa qualitativa-descritiva realizada por meio de entrevistas semiestruturadas com 39 participantes (3 empreendedores e 36 clientes de barbearias) com análise de conteúdo (Bardin).
 
-### Principais Resultados
-[Descrever os principais resultados encontrados.]
+Principal: Identificou que a implementação de sistemas de agendamento digital é apontada por 100% dos entrevistados como uma inovação indispensável para a gestão do tempo, fidelização e redução de tempos mortos na rotina de atendimento.
 
-### Contribuição para o Projeto
-[Explicar como o artigo contribui para o desenvolvimento do BarberTech.]
+Contribuição para o Projeto: Justifica os requisitos de usabilidade e a inclusão de lembretes/canais diretos de agendamento no software sob a perspetiva do comportamento e retenção dos clientes.
 
 ---
 
