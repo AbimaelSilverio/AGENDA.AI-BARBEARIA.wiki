@@ -71,7 +71,7 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 
 | Ranking | Artigo | Q1 | Q2 | Q3 | Q4 | Q5 | Pontuação | Link |
 |---:|---|---:|---:|---:|---:|---:|---:|---|
-| 1 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
+| 1 | Artigo 1 – Sistema de Agendamento Online para uma Barbearia | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | Link: https://repositorio.ifb.edu.br/bitstreams/d7d0cb44-c8ef-4925-bb5c-008c2bf770cf/download |
 | 2 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
 | 3 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
 | 4 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
@@ -86,15 +86,15 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 
 # 6. Resumo dos Artigos Lidos
 
-## Artigo 1 – [Título]
+Artigo 1 – Sistema de Agendamento Online para uma Barbearia
 
-**Autores:** [Autores]
+Autores:João Augusto de Castro Cruz e Pedro Henrique da Silva Santos
 
-**Ano:** [Ano]
+Ano:2025
 
-**Base de dados:** [Base]
+Base de dados:Repositório Institucional do Instituto Federal de Brasília (RI-IFB)
 
-**Link:** [Link]
+Link:https://repositorio.ifb.edu.br/bitstreams/d7d0cb44-c8ef-4925-bb5c-008c2bf770cf/download
 
 ### Objetivo
 [Descrever o objetivo do artigo.]
