@@ -73,7 +73,7 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 |---:|---|---:|---:|---:|---:|---:|---:|---|
 | 1 | Artigo 1 – Sistema de Agendamento Online para uma Barbearia | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | Link: https://repositorio.ifb.edu.br/bitstreams/d7d0cb44-c8ef-4925-bb5c-008c2bf770cf/download |
 | 2 | Empreendedorismo em Barbearias: Uma Análise dos Processos de Inovação para Melhoria do Atendimento ao Cliente | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | Link: [Revista Ágora - UnC](https://www.periodicos.unc.br/index.php/agora/article/view/3735/2075)|
-| 3 | | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
+| 3 |  BeautyApp – Aplicativo para Agendamento de Serviços de Beleza| [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [https://repositorio.ifg.edu.br/bitstream/prefix/1813/1/tcc_%20Talles%20Suares%20Nascimento.pdf] |
 | 4 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
 | 5 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
 | 6 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
@@ -134,7 +134,25 @@ Contribuição para o Projeto: Justifica os requisitos de usabilidade e a inclus
 
 ---
 
-## Artigo 3 – [Título]
+Artigo 3 – BeautyApp: Aplicativo para Agendamento de Serviços de Beleza
+
+Autores: Talles Suares Nascimento
+
+Ano: 2023  
+ 
+Base de dados: Repositório Institucional do Instituto Federal de Goiás (RI-IFG)
+
+Link: https://repositorio.ifg.edu.br/bitstream/prefix/1813/1/tcc_%20Talles%20Suares%20Nascimento.pdf
+
+Objetivo: Projetar e implementar um aplicativo focado no agendamento de serviços de beleza e estética, visando otimizar o tempo de atendimento, organizar os horários dos profissionais e possibilitar o acompanhamento do faturamento do estabelecimento.
+
+Metodologia: Pesquisa aplicada orientada ao desenvolvimento tecnológico utilizando a metodologia ágil Scrum. A modelagem de requisitos e diagramas foi realizada com o Lucidchart. A arquitetura utilizou Firebase no back-end para persistência e autenticação em tempo real e Flutter no front-end para a interface mobile/web.   
+
+Principais Resultados: O aplicativo provou ser simples e intuitivo para os clientes ao garantir horários de atendimento sem filas de espera, além de fornecer aos profissionais uma visão clara da rotina de trabalho diária/mensal e um controle financeiro do faturamento acumulado.
+
+Contribuição para o Projeto: Serve como modelo de referência arquitetural para a integração entre o módulo de agendamentos e o módulo de controle financeiro básico do Agenda.Ai Barber, auxiliando na definição de regras de negócio para cálculo de faturamento por período e organização do fluxo de trabalho do barbeiro.
+
+## Artigo 4 – [Título]
 
 **Autores:** [Autores]
 
