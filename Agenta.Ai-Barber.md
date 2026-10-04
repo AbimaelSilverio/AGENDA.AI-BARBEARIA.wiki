@@ -113,8 +113,6 @@ O sistema alcançou tempos de resposta HTTP inferiores a 1 segundo (média entre
 
 O trabalho fornece uma referência direta de Engenharia de Software aplicável ao desenvolvimento da aplicação. Ele valida a eficiência da arquitetura MVC e do agendamento em tempo real, servindo de guia prático para a estruturação do banco de dados (DER e Diagrama de Classes), definição de requisitos funcionais de concorrência de horários e implementação de painéis/dashboards operacionais.
 
----
-
 ## Artigo 2 – Empreendedorismo em Barbearias: Uma Análise dos Processos de Inovação para Melhoria do Atendimento ao Cliente
 
 **Autores:** Jonatas da Mota Sandes e Edi Carlos de Oliveira
