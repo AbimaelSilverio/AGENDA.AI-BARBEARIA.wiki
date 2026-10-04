@@ -18,10 +18,12 @@ O Projeto Agenta.Ai Barber tem como objetivo desenvolver de um sistema de gestã
 
 | Base de Dados | String de Busca | Quantidade de Resultados |
 |---|---|---:|
-| Google academico | ("sistema de agendamento" OR "marcação de horários" OR "plataforma de reservas") AND (barbearia OR barbershop) |
-| Google Acadêmico | ("software de barbearia" OR "aplicativo para barbearia" OR "sistema de gerenciamento de barbearia" OR "sistema de gestão para barbearia") AND (barbearia OR barbershop)
-| Google Acadêmico | ("gestão de dados" OR "gerenciamento de dados") AND (barbearia OR "serviços de barbearia") AND (clientes OR profissionais OR serviços OR agendamentos) AND ("banco de dados" OR "sistema de informação") | 
-| Google Acadêmico | "sistema de agendamento" AND barbearia | ~18mil
+| Google academico | ("sistema de agendamento" OR "marcação de horários" OR "plataforma de reservas") AND (barbearia OR barbershop) |~54
+| Google Acadêmico | ("software de barbearia" OR "aplicativo para barbearia" OR "sistema de gerenciamento de barbearia" OR "sistema de gestão para barbearia") AND (barbearia OR barbershop) |~0
+| Google Acadêmico | ("gestão de dados" OR "gerenciamento de dados") AND (barbearia OR "serviços de barbearia") AND (clientes OR profissionais OR serviços OR agendamentos) AND ("banco de dados" OR "sistema de informação")|~20
+| Google Acadêmico | "sistema de agendamento" barbearia (web OR aplicativo OR sistema) | ~62
+
+
 
 
 ---
@@ -151,27 +153,27 @@ Principais Resultados: O aplicativo provou ser simples e intuitivo para os clien
 
 Contribuição para o Projeto: Serve como modelo de referência arquitetural para a integração entre o módulo de agendamentos e o módulo de controle financeiro básico do Agenda.Ai Barber, auxiliando na definição de regras de negócio para cálculo de faturamento por período e organização do fluxo de trabalho do barbeiro.
 
-## Artigo 4 – [Título]
+## Artigo 4 – Sistemas de agendamento para barbearias: o papel dos sistemas de agendamento na melhoria da experiência do cliente em barbearias   
 
-**Autores:** [Autores]
+**Autores:** Matheus V. L. Freitas, Paulo R. Toledo Junior, Rogério L. S. Oliveira
 
-**Ano:** [Ano]
+**Ano:** 2023
 
-**Base de dados:** [Base]
+**Base de dados:** RIC - Repositório Institucional do Centro Paula Souza (VII Simpósio de Tecnologia da Fatec Jales
 
-**Link:** [Link]
+**Link:** https://ric.cps.sp.gov.br/handle/123456789/21484
 
 ### Objetivo
-[Descrever o objetivo do artigo.]
+Desenvolver um sistema web gratuito voltado a agilizar, otimizar e automatizar os processos de agendamento de horários em barbearias e salões de beleza, visando reduzir o tempo de espera, aprimorar a gestão de portfólios e proporcionar maior comodidade e satisfação tanto para os clientes quanto para os profissionais.
 
 ### Metodologia
-[Descrever brevemente a metodologia utilizada.]
+A pesquisa apoiou-se em um levantamento de dados aplicado por meio de formulários digitais (Google Forms) direcionados a profissionais e clientes do setor. Para o desenvolvimento e modelagem do software, foram adotados os passos metodológicos da engenharia de software propostos por Pressman (2011), utilizando a Linguagem Unificada de Modelagem (UML) e o software ASTAH UML para a criação de diagramas estruturais. A implementação do sistema web empregou a linguagem Java, PostgreSQL (com pgAdmin) para o gerenciamento do banco de dados, além de HTML5, CSS3, JavaScript e Bootstrap para a construção da interface.
 
 ### Principais Resultados
-[Descrever os principais resultados encontrados.]
+A análise dos dados apontou que a maioria dos estabelecimentos já adota horários marcados, mas enfrenta dificuldades operacionais recorrentes, como o esquecimento de clientes e cancelamentos de última hora. O estudo demonstrou alta receptividade do público, com cerca de 87,5% dos profissionais e 60% dos clientes afirmando que utilizariam uma plataforma centralizada para agendamentos, visualização de preços e portfólios. Como produto final, o projeto entregou um sistema funcional estruturado para três perfis de usuários (administrador, barbeiro e cliente), contando com telas de autenticação, listagem de serviços, controle financeiro básico e gestão de agendamentos.
 
 ### Contribuição para o Projeto
-[Explicar como o artigo contribui para o desenvolvimento do BarberTech.]
+Serve como uma excelente referência empírica e arquitetural para o Agenda.Ai Barber, validando a importância de funcionalidades essenciais como o controle de agendamentos online, a separação de perfis de acesso (cliente, barbeiro e administrador) e a adoção de estratégias voltadas a mitigar o absenteísmo e a otimizar a rotina operacional das barbearias.
 
 ---
 
