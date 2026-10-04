@@ -53,7 +53,7 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 | **1** | Sistema de Agendamento Online para uma Barbearia | 0 | 0 | 0 | 0 | 0 | **0** | [Link](https://repositorio.ifb.edu.br/bitstreams/d7d0cb44-c8ef-4925-bb5c-008c2bf770cf/download) |
 | **2** | Empreendedorismo em Barbearias: Uma Análise dos Processos de Inovação para Melhoria do Atendimento ao Cliente | 0 | 0 | 0 | 0 | 0 | **0** | [Link](https://www.periodicos.unc.br/index.php/agora/article/view/3735/2075) |
 | **3** | BeautyApp: Aplicativo para Agendamento de Serviços de Beleza | 0 | 0 | 0 | 0 | 0 | **0** | [Link](https://repositorio.ifg.edu.br/bitstream/prefix/1813/1/tcc_%20Talles%20Suares%20Nascimento.pdf) |
-| **4** | Sistemas de agendamento para barbearias: o papel dos sistemas de agendamento na melhoria da experiência do cliente em barbearias | 0 | 0 | 0 | 0 | 0 | **0** | [Link](https://ric.cps.sp.gov.br/handle/123456789/21484) |
+| **4** | Sistemas de agendamento para barbearias: o papel dos sistemas de agendamento na melhoria da experiência do cliente em barbearias | 0 | 0 | 0 | 0 | 0 | **0** | [Link](https://ric.cps.sp.gov.br/handle/123456789/16700) |
 | **5** | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
 | **6** | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
 | **7** | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
@@ -128,7 +128,7 @@ Serve como modelo de referência arquitetural para a integração entre o módul
 **Autores:** Matheus V. L. Freitas, Paulo R. Toledo Junior, Rogério L. S. Oliveira[cite: 1]  
 **Ano:** 2023[cite: 1]  
 **Base de dados:** RIC - Repositório Institucional do Centro Paula Souza (VII Simpósio de Tecnologia da Fatec Jales)[cite: 1]  
-**Link:** https://ric.cps.sp.gov.br/handle/123456789/21484  
+**Link:** https://ric.cps.sp.gov.br/handle/123456789/16700 
 
 #### Objetivo
 Desenvolver um sistema web gratuito voltado a agilizar, otimizar e automatizar os processos de agendamento de horários em barbearias e salões de beleza, visando reduzir o tempo de espera, aprimorar a gestão de portfólios e proporcionar maior comodidade e satisfação tanto para os clientes quanto para os profissionais.
