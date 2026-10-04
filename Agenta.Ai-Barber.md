@@ -87,6 +87,8 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 
 6. Resumo dos Artigos Lidos
 
+## 6. Resumo dos Artigos Lidos
+
 ## Artigo 1 – Sistema de Agendamento Online para uma Barbearia
 
 **Autores:** João Augusto de Castro Cruz e Pedro Henrique da Silva Santos
@@ -98,20 +100,18 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 **Link:** https://repositorio.ifb.edu.br/bitstreams/d7d0cb44-c8ef-4925-bb5c-008c2bf770cf/download
 
 ### Objetivo
-
 Desenvolver e implementar um sistema web de agendamento online para uma barbearia que simplifique o processo de marcação de horários, elimine conflitos de agenda causados pelo método manual e melhore a gestão do tempo e do atendimento tanto para os clientes quanto para os profissionais.
 
 ### Metodologia
-
 A pesquisa possui abordagem mista (qualitativa para o levantamento de requisitos junto ao proprietário e quantitativa para validação de métricas) e caráter exploratório. O desenvolvimento do software seguiu o padrão arquitetural Model-View-Controller (MVC) com o framework Django em Python, HTML5, CSS3, JavaScript (com biblioteca Chart.js para dashboards) e banco de dados SQLite3. Para validação, foram realizados testes de tempo de resposta HTTP e aplicação de questionário de usabilidade baseado nos critérios de Jakob Nielsen e na norma ISO 9241-11.
 
-### Principal
-
+### Principais Resultados
 O sistema alcançou tempos de resposta HTTP inferiores a 1 segundo (média entre 0,04 e 0,30 segundos), garantindo alta fluidez de usabilidade. A atualização de disponibilidade em tempo real eliminou o choque de marcações e permitiu a geração de relatórios de desempenho via dashboards. A avaliação do cliente confirmou alto nível de satisfação em relação à facilidade de uso, velocidade e eficácia funcional do sistema.
 
 ### Contribuição para o Projeto
-
 O trabalho fornece uma referência direta de Engenharia de Software aplicável ao desenvolvimento da aplicação. Ele valida a eficiência da arquitetura MVC e do agendamento em tempo real, servindo de guia prático para a estruturação do banco de dados (DER e Diagrama de Classes), definição de requisitos funcionais de concorrência de horários e implementação de painéis/dashboards operacionais.
+
+---
 
 ## Artigo 2 – Empreendedorismo em Barbearias: Uma Análise dos Processos de Inovação para Melhoria do Atendimento ao Cliente
 
@@ -121,15 +121,19 @@ O trabalho fornece uma referência direta de Engenharia de Software aplicável a
 
 **Base de dados:** Revista Ágora / Google Académico (ISSN: 2237-9010)
 
-**Link:** [Revista Ágora - UnC](https://www.periodicos.unc.br/index.php/agora/article/view/3735/2075)
+**Link:** https://www.periodicos.unc.br/index.php/agora/article/view/3735/2075
 
-### Objetivo: Analisar como os processos de inovação tecnológica e diferenciação de serviços impactam o atendimento e a gestão em barbearias modernas (barbershops).
+### Objetivo
+Analisar como os processos de inovação tecnológica e diferenciação de serviços impactam o atendimento e a gestão em barbearias modernas (barbershops).
 
-### Metodologia: Pesquisa qualitativa-descritiva realizada por meio de entrevistas semiestruturadas com 39 participantes (3 empreendedores e 36 clientes de barbearias) com análise de conteúdo (Bardin).
+### Metodologia
+Pesquisa qualitativa-descritiva realizada por meio de entrevistas semiestruturadas com 39 participantes (3 empreendedores e 36 clientes de barbearias) com análise de conteúdo (Bardin).
 
-### Principal: Identificou que a implementação de sistemas de agendamento digital é apontada por 100% dos entrevistados como uma inovação indispensável para a gestão do tempo, fidelização e redução de tempos mortos na rotina de atendimento.
+### Principais Resultados
+Identificou que a implementação de sistemas de agendamento digital é apontada por 100% dos entrevistados como uma inovação indispensável para a gestão do tempo, fidelização e redução de tempos mortos na rotina de atendimento.
 
-### Contribuição para o Projeto: Justifica os requisitos de usabilidade e a inclusão de lembretes/canais diretos de agendamento no software sob a perspetiva do comportamento e retenção dos clientes.
+### Contribuição para o Projeto
+Justifica os requisitos de usabilidade e a inclusão de lembretes/canais diretos de agendamento no software sob a perspetiva do comportamento e retenção dos clientes.
 
 ---
 
@@ -137,41 +141,47 @@ O trabalho fornece uma referência direta de Engenharia de Software aplicável a
 
 **Autores:** Talles Suares Nascimento
 
-**Ano:** 2023  
- 
+**Ano:** 2023
+
 **Base de dados:** Repositório Institucional do Instituto Federal de Goiás (RI-IFG)
 
 **Link:** https://repositorio.ifg.edu.br/bitstream/prefix/1813/1/tcc_%20Talles%20Suares%20Nascimento.pdf
 
-### Objetivo: Projetar e implementar um aplicativo focado no agendamento de serviços de beleza e estética, visando otimizar o tempo de atendimento, organizar os horários dos profissionais e possibilitar o acompanhamento do faturamento do estabelecimento.
+### Objetivo
+Projetar e implementar um aplicativo focado no agendamento de serviços de beleza e estética, visando otimizar o tempo de atendimento, organizar os horários dos profissionais e possibilitar o acompanhamento do faturamento do estabelecimento.
 
-### Metodologia: Pesquisa aplicada orientada ao desenvolvimento tecnológico utilizando a metodologia ágil Scrum. A modelagem de requisitos e diagramas foi realizada com o Lucidchart. A arquitetura utilizou Firebase no back-end para persistência e autenticação em tempo real e Flutter no front-end para a interface mobile/web.   
+### Metodologia
+Pesquisa aplicada orientada ao desenvolvimento tecnológico utilizando a metodologia ágil Scrum. A modelagem de requisitos e diagramas foi realizada com o Lucidchart. A arquitetura utilizou Firebase no back-end para persistência e autenticação em tempo real e Flutter no front-end para a interface mobile/web.
 
-### Principais Resultados: O aplicativo provou ser simples e intuitivo para os clientes ao garantir horários de atendimento sem filas de espera, além de fornecer aos profissionais uma visão clara da rotina de trabalho diária/mensal e um controle financeiro do faturamento acumulado.
+### Principais Resultados
+O aplicativo provou ser simples e intuitivo para os clientes ao garantir horários de atendimento sem filas de espera, além de fornecer aos profissionais uma visão clara da rotina de trabalho diária/mensal e um controle financeiro do faturamento acumulado.
 
-### Contribuição para o Projeto: Serve como modelo de referência arquitetural para a integração entre o módulo de agendamentos e o módulo de controle financeiro básico do Agenda.Ai Barber, auxiliando na definição de regras de negócio para cálculo de faturamento por período e organização do fluxo de trabalho do barbeiro.
+### Contribuição para o Projeto
+Serve como modelo de referência arquitetural para a integração entre o módulo de agendamentos e o módulo de controle financeiro básico do Agenda.Ai Barber, auxiliando na definição de regras de negócio para cálculo de faturamento por período e organização do fluxo de trabalho do barbeiro.
 
-## Artigo 4 – Sistemas de agendamento para barbearias: o papel dos sistemas de agendamento na melhoria da experiência do cliente em barbearias   
+---
 
-**Autores:** Matheus V. L. Freitas, Paulo R. Toledo Junior, Rogério L. S. Oliveira
+## Artigo 4 – Sistemas de agendamento para barbearias: o papel dos sistemas de agendamento na melhoria da experiência do cliente em barbearias[cite: 1]
 
-**Ano:** 2023
+**Autores:** Matheus V. L. Freitas, Paulo R. Toledo Junior, Rogério L. S. Oliveira[cite: 1]
 
-**Base de dados:** RIC - Repositório Institucional do Centro Paula Souza (VII Simpósio de Tecnologia da Fatec Jales
+**Ano:** 2023[cite: 1]
+
+**Base de dados:** RIC - Repositório Institucional do Centro Paula Souza (VII Simpósio de Tecnologia da Fatec Jales)[cite: 1]
 
 **Link:** https://ric.cps.sp.gov.br/handle/123456789/21484
 
 ### Objetivo
-Desenvolver um sistema web gratuito voltado a agilizar, otimizar e automatizar os processos de agendamento de horários em barbearias e salões de beleza, visando reduzir o tempo de espera, aprimorar a gestão de portfólios e proporcionar maior comodidade e satisfação tanto para os clientes quanto para os profissionais.
+Desenvolver um sistema web gratuito voltado a agilizar, otimizar e automatizar os processos de agendamento de horários em barbearias e salões de beleza, visando reduzir o tempo de espera, aprimorar a gestão de portfólios e proporcionar maior comodidade e satisfação tanto para os clientes quanto para os profissionais[cite: 1, 2].
 
 ### Metodologia
-A pesquisa apoiou-se em um levantamento de dados aplicado por meio de formulários digitais (Google Forms) direcionados a profissionais e clientes do setor. Para o desenvolvimento e modelagem do software, foram adotados os passos metodológicos da engenharia de software propostos por Pressman (2011), utilizando a Linguagem Unificada de Modelagem (UML) e o software ASTAH UML para a criação de diagramas estruturais. A implementação do sistema web empregou a linguagem Java, PostgreSQL (com pgAdmin) para o gerenciamento do banco de dados, além de HTML5, CSS3, JavaScript e Bootstrap para a construção da interface.
+A pesquisa apoiou-se em um levantamento de dados aplicado por meio de formulários digitais (Google Forms) direcionados a profissionais e clientes do setor[cite: 3]. Para o desenvolvimento e modelagem do software, foram adotados os passos metodológicos da engenharia de software propostos por Pressman (2011), utilizando a Linguagem Unificada de Modelagem (UML) e o software ASTAH UML para a criação de diagramas estruturais[cite: 3]. A implementação do sistema web empregou a linguagem Java, PostgreSQL (com pgAdmin) para o gerenciamento do banco de dados, além de HTML5, CSS3, JavaScript e Bootstrap para a construção da interface[cite: 3].
 
 ### Principais Resultados
-A análise dos dados apontou que a maioria dos estabelecimentos já adota horários marcados, mas enfrenta dificuldades operacionais recorrentes, como o esquecimento de clientes e cancelamentos de última hora. O estudo demonstrou alta receptividade do público, com cerca de 87,5% dos profissionais e 60% dos clientes afirmando que utilizariam uma plataforma centralizada para agendamentos, visualização de preços e portfólios. Como produto final, o projeto entregou um sistema funcional estruturado para três perfis de usuários (administrador, barbeiro e cliente), contando com telas de autenticação, listagem de serviços, controle financeiro básico e gestão de agendamentos.
+A análise dos dados apontou que a maioria dos estabelecimentos já adota horários marcados, mas enfrenta dificuldades operacionais recorrentes, como o esquecimento de clientes e cancelamentos de última hora[cite: 4]. O estudo demonstrou alta receptividade do público, com cerca de 87,5% dos profissionais e 60% dos clientes afirmando que utilizariam uma plataforma centralizada para agendamentos, visualização de preços e portfólios[cite: 5, 8]. Como produto final, o projeto entregou um sistema funcional estruturado para três perfis de usuários (administrador, barbeiro e cliente), contando com telas de autenticação, listagem de serviços, controle financeiro básico e gestão de agendamentos[cite: 8, 9, 10].
 
 ### Contribuição para o Projeto
-Serve como uma excelente referência empírica e arquitetural para o Agenda.Ai Barber, validando a importância de funcionalidades essenciais como o controle de agendamentos online, a separação de perfis de acesso (cliente, barbeiro e administrador) e a adoção de estratégias voltadas a mitigar o absenteísmo e a otimizar a rotina operacional das barbearias.
+Serve como uma excelente referência empírica e arquitetural para o Agenda.Ai Barber, validando a importância de funcionalidades essenciais como o controle de agendamentos online, a separação de perfis de acesso (cliente, barbeiro e administrador)[cite: 8] e a adoção de estratégias voltadas a mitigar o absenteísmo e a otimizar a rotina operacional das barbearias.
 
 ---
 
