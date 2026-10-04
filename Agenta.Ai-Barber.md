@@ -11,6 +11,7 @@ O Projeto Agenta.Ai Barber tem como objetivo desenvolver de um sistema de gestã
 | Gestão de dados de barbearia | Gerenciamento de informações de clientes, profissionais, serviços e agendamentos.
 
 
+
 ---
 
  2.String de Busca
@@ -20,6 +21,7 @@ O Projeto Agenta.Ai Barber tem como objetivo desenvolver de um sistema de gestã
 | Google academico | ("sistema de agendamento" OR "marcação de horários" OR "plataforma de reservas") AND (barbearia OR barbershop) |
 | Google Acadêmico | ("software de barbearia" OR "aplicativo para barbearia" OR "sistema de gerenciamento de barbearia" OR "sistema de gestão para barbearia") AND (barbearia OR barbershop)
 | Google Acadêmico | ("gestão de dados" OR "gerenciamento de dados") AND (barbearia OR "serviços de barbearia") AND (clientes OR profissionais OR serviços OR agendamentos) AND ("banco de dados" OR "sistema de informação") | 
+| Google Acadêmico | "sistema de agendamento" AND barbearia | ~18mil
 
 
 ---
