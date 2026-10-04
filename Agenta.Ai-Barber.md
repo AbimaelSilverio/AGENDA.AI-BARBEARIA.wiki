@@ -87,8 +87,6 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 
 6. Resumo dos Artigos Lidos
 
-## 6. Resumo dos Artigos Lidos
-
 ## Artigo 1 – Sistema de Agendamento Online para uma Barbearia
 
 **Autores:** João Augusto de Castro Cruz e Pedro Henrique da Silva Santos
