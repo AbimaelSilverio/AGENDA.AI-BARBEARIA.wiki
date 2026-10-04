@@ -131,18 +131,17 @@ Serve como modelo de referência arquitetural para a integração entre o módul
 **Link:** https://ric.cps.sp.gov.br/handle/123456789/21484  
 
 #### Objetivo
-Desenvolver um sistema web gratuito voltado a agilizar, otimizar e automatizar os processos de agendamento de horários em barbearias e salões de beleza, visando reduzir o tempo de espera, aprimorar a gestão de portfólios e proporcionar maior comodidade e satisfação tanto para os clientes quanto para os profissionais[cite: 1, 2].
+Desenvolver um sistema web gratuito voltado a agilizar, otimizar e automatizar os processos de agendamento de horários em barbearias e salões de beleza, visando reduzir o tempo de espera, aprimorar a gestão de portfólios e proporcionar maior comodidade e satisfação tanto para os clientes quanto para os profissionais.
 
 #### Metodologia
-A pesquisa apoiou-se em um levantamento de dados aplicado por meio de formulários digitais (Google Forms) direcionados a profissionais e clientes do setor[cite: 3]. Para o desenvolvimento e modelagem do software, foram adotados os passos metodológicos da engenharia de software propostos por Pressman (2011), utilizando a Linguagem Unificada de Modelagem (UML) e o software ASTAH UML para a criação de diagramas estruturais[cite: 3]. A implementação do sistema web empregou a linguagem Java, PostgreSQL (com pgAdmin) para o gerenciamento do banco de dados, além de HTML5, CSS3, JavaScript e Bootstrap para a construção da interface[cite: 3].
+A pesquisa apoiou-se em um levantamento de dados aplicado por meio de formulários digitais (Google Forms) direcionados a profissionais e clientes do setor[cite: 3]. Para o desenvolvimento e modelagem do software, foram adotados os passos metodológicos da engenharia de software propostos por Pressman (2011), utilizando a Linguagem Unificada de Modelagem (UML) e o software ASTAH UML para a criação de diagramas estruturais. A implementação do sistema web empregou a linguagem Java, PostgreSQL (com pgAdmin) para o gerenciamento do banco de dados, além de HTML5, CSS3, JavaScript e Bootstrap para a construção da interface.
 
 #### Principais Resultados
-A análise dos dados apontou que a maioria dos estabelecimentos já adota horários marcados, mas enfrenta dificuldades operacionais recorrentes, como o esquecimento de clientes e cancelamentos de última hora[cite: 4]. O estudo demonstrou alta receptividade do público, com cerca de 87,5% dos profissionais e 60% dos clientes afirmando que utilizariam uma plataforma centralizada para agendamentos, visualização de preços e portfólios[cite: 5, 8]. Como produto final, o projeto entregou um sistema funcional estruturado para três perfis de usuários (administrador, barbeiro e cliente), contando com telas de autenticação, listagem de serviços, controle financeiro básico e gestão de agendamentos[cite: 8, 9, 10].
+A análise dos dados apontou que a maioria dos estabelecimentos já adota horários marcados, mas enfrenta dificuldades operacionais recorrentes, como o esquecimento de clientes e cancelamentos de última hora. O estudo demonstrou alta receptividade do público, com cerca de 87,5% dos profissionais e 60% dos clientes afirmando que utilizariam uma plataforma centralizada para agendamentos, visualização de preços e portfólios. Como produto final, o projeto entregou um sistema funcional estruturado para três perfis de usuários (administrador, barbeiro e cliente), contando com telas de autenticação, listagem de serviços, controle financeiro básico e gestão de agendamentos.
 
 #### Contribuição para o Projeto
 Serve como uma excelente referência empírica e arquitetural para o Agenda.Ai Barber, validando a importância de funcionalidades essenciais como o controle de agendamentos online, a separação de perfis de acesso (cliente, barbeiro e administrador)[cite: 8] e a adoção de estratégias voltadas a mitigar o absenteísmo e a otimizar a rotina operacional das barbearias.
 
-*(Artigos 5 a 10: Repetir a mesma estrutura acima para os demais artigos selecionados)*
 
 ## 7. Considerações Finais
 
