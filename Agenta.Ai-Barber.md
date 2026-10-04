@@ -51,7 +51,7 @@ Os seguintes critérios serão utilizados para excluir os artigos:
 | Ranking | Artigo | Q1 | Q2 | Q3 | Q4 | Q5 | Pontuação | Link |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **1** | Sistema de Agendamento Online para uma Barbearia | 0 | 0 | 0 | 0 | 0 | **0** | [Link](https://repositorio.ifb.edu.br/bitstreams/d7d0cb44-c8ef-4925-bb5c-008c2bf770cf/download) |
-| **2** | Empreendedorismo em Barbearias: Uma Análise dos Processos de Inovação para Melhoria do Atendimento ao Cliente | 0 | 0 | 0 | 0 | 0 | **10** | [Link](https://www.periodicos.unc.br/index.php/agora/article/view/3735/2075) |
+| **2** | Empreendedorismo em Barbearias: Uma Análise dos Processos de Inovação para Melhoria do Atendimento ao Cliente | 0 | 0 | 0 | 0 | 0 | **0** | [Link](https://www.periodicos.unc.br/index.php/agora/article/view/3735/2075) |
 | **3** | BeautyApp: Aplicativo para Agendamento de Serviços de Beleza | 0 | 0 | 0 | 0 | 0 | **0** | [Link](https://repositorio.ifg.edu.br/bitstream/prefix/1813/1/tcc_%20Talles%20Suares%20Nascimento.pdf) |
 | **4** | Sistemas de agendamento para barbearias: o papel dos sistemas de agendamento na melhoria da experiência do cliente em barbearias | 0 | 0 | 0 | 0 | 0 | **0** | [Link](https://ric.cps.sp.gov.br/handle/123456789/21484) |
 | **5** | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
