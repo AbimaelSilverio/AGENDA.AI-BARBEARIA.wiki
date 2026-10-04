@@ -1,101 +1,74 @@
-O Projeto Agenta.Ai Barber tem como objetivo desenvolver de um sistema de gestão e agendamento online para barbearias, com recursos para organização da agenda, agendamento de clientes e controle financeiro básico.
+O Projeto Agenda.Ai Barber tem como objetivo o desenvolvimento de um sistema de gestão e agendamento online para barbearias, com recursos para organização da agenda, agendamento de clientes e controle financeiro básico.
 
- Revisão Sistemática de Literatura
+## Revisão Sistemática de Literatura
 
- 1.Lista de Termos e Sinônimos
+### 1. Lista de Termos e Sinônimos
 
 | Termo | Sinônimos |
-|---|---|
-| Sistema de agendamento para barbearias | Plataforma de reservas para serviços de barbearia e Sistema de marcação de horários em barbearias|
-| Software de barbearia| Aplicativo para barbearia, Sistema de gerenciamento de barbearia e Sistema de gestão para barbearia|
-| Gestão de dados de barbearia | Gerenciamento de informações de clientes, profissionais, serviços e agendamentos.
+| :--- | :--- |
+| **Sistema de agendamento para barbearias** | Plataforma de reservas para serviços de barbearia e Sistema de marcação de horários em barbearias |
+| **Software de barbearia** | Aplicativo para barbearia, Sistema de gerenciamento de barbearia e Sistema de gestão para barbearia |
+| **Gestão de dados de barbearia** | Gerenciamento de informações de clientes, profissionais, serviços e agendamentos |
 
-
-
----
-
- 2.String de Busca
+### 2. String de Busca
 
 | Base de Dados | String de Busca | Quantidade de Resultados |
-|---|---|---:|
-| Google academico | ("sistema de agendamento" OR "marcação de horários" OR "plataforma de reservas") AND (barbearia OR barbershop) |~54
-| Google Acadêmico | ("software de barbearia" OR "aplicativo para barbearia" OR "sistema de gerenciamento de barbearia" OR "sistema de gestão para barbearia") AND (barbearia OR barbershop) |~0
-| Google Acadêmico | ("gestão de dados" OR "gerenciamento de dados") AND (barbearia OR "serviços de barbearia") AND (clientes OR profissionais OR serviços OR agendamentos) AND ("banco de dados" OR "sistema de informação")|~20
-| Google Acadêmico | "sistema de agendamento" barbearia (web OR aplicativo OR sistema) | ~62
+| :--- | :--- | :--- |
+| Google Acadêmico | `("sistema de agendamento" OR "marcação de horários" OR "plataforma de reservas") AND (barbearia OR barbershop)` | ~54 |
+| Google Acadêmico | `("software de barbearia" OR "aplicativo para barbearia" OR "sistema de gerenciamento de barbearia" OR "sistema de gestão para barbearia") AND (barbearia OR barbershop)` | ~0 |
+| Google Acadêmico | `("gestão de dados" OR "gerenciamento de dados") AND (barbearia OR "serviços de barbearia") AND (clientes OR profissionais OR serviços OR agendamentos) AND ("banco de dados" OR "sistema de informação")` | ~20 |
+| Google Acadêmico | `"sistema de agendamento" barbearia (web OR aplicativo OR sistema)` | ~62 |
 
-
-
-
----
-
- 3.Critérios de Inclusão
-
+### 3. Critérios de Inclusão
 Os seguintes critérios serão utilizados para selecionar os artigos:
+* Estudos publicados entre 2020 e 2026;
+* Estudos que abordem sistemas de agendamento, gerenciamento ou gestão de serviços;
+* Artigos relacionados à gestão de dados e bancos de dados aplicados a sistemas de informação.
 
-- Estudo publicados entre 2020 e 2026;
-- Estudos que abordem sistemas de agendamento, gerenciamento ou gestão de serviços;
-- Artigos relacionados à gestão de dados e bancos de dados aplicados a sistemas de informação.
-
-
----
-
- 4.Critérios de Exclusão
-
+### 4. Critérios de Exclusão
 Os seguintes critérios serão utilizados para excluir os artigos:
+* Estudos sem relação com agendamento, gestão de serviço, usabilidade ou relatórios;
+* Estudos publicados fora do período de 2020 a 2026;
+* Artigos que não estejam relacionados à gestão de dados, bancos de dados ou sistemas de informação.
 
-- Estudo sem relaçao com agendamento, gestao de servico, usabilidade ou relatorios;
-- Estudos publicados fora do período de 2020 a 2026;
-- Artigos que não estejam relacionados à gestão de dados, bancos de dados ou sistemas de informação.
-
-
----
-
- 5. Questões de Qualidade e Ranking dos Artigos
+## Questões de Qualidade e Ranking dos Artigos
 
 | Código | Questão |
-|---|---|
-| Q1 | O artigo apresenta relação direta com o tema do projeto? |
-| Q2 | O objetivo do artigo está claramente definido? |
-| Q3 | A metodologia utilizada está descrita? |
-| Q4 | Os resultados são apresentados de forma clara? |
-| Q5 | O artigo apresenta informações relevantes para o projeto? |
+| :--- | :--- |
+| **Q1** | O artigo apresenta relação direta com o tema do projeto? |
+| **Q2** | O objetivo do artigo está claramente definido? |
+| **Q3** | A metodologia utilizada está descrita? |
+| **Q4** | Os resultados são apresentados de forma clara? |
+| **Q5** | O artigo apresenta informações relevantes para o projeto? |
 
-### Critério de Pontuação
+**Critério de Pontuação:**
+* **0 pontos:** Não atende ao critério.
+* **1 ponto:** Atende parcialmente ao critério.
+* **2 pontos:** Atende completamente ao critério.
 
-- **0 pontos:** Não atende ao critério.
-- **1 ponto:** Atende parcialmente ao critério.
-- **2 pontos:** Atende completamente ao critério.
-
----
-
-## 5.1 Ranking dos Artigos
+### 5.1 Ranking dos Artigos
 
 | Ranking | Artigo | Q1 | Q2 | Q3 | Q4 | Q5 | Pontuação | Link |
-|---:|---|---:|---:|---:|---:|---:|---:|---|
-| 1 | Artigo 1 – Sistema de Agendamento Online para uma Barbearia | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | Link: https://repositorio.ifb.edu.br/bitstreams/d7d0cb44-c8ef-4925-bb5c-008c2bf770cf/download |
-| 2 | Empreendedorismo em Barbearias: Uma Análise dos Processos de Inovação para Melhoria do Atendimento ao Cliente | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | Link: [Revista Ágora - UnC](https://www.periodicos.unc.br/index.php/agora/article/view/3735/2075)|
-| 3 |  BeautyApp – Aplicativo para Agendamento de Serviços de Beleza| [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [https://repositorio.ifg.edu.br/bitstream/prefix/1813/1/tcc_%20Talles%20Suares%20Nascimento.pdf] |
-| 4 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
-| 5 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
-| 6 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
-| 7 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
-| 8 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
-| 9 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
-| 10 | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
+| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **1** | Artigo 1 – Sistema de Agendamento Online para uma Barbearia | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link](https://repositorio.ifb.edu.br/bitstreams/d7d0cb44-c8ef-4925-bb5c-008c2bf770cf/download) |
+| **2** | Empreendedorismo em Barbearias: Uma Análise dos Processos de Inovação para Melhoria do Atendimento ao Cliente | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Revista Ágora - UnC](https://www.periodicos.unc.br/index.php/agora/article/view/3735/2075) |
+| **3** | BeautyApp – Aplicativo para Agendamento de Serviços de Beleza | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link](https://repositorio.ifg.edu.br/bitstream/prefix/1813/1/tcc_%20Talles%20Suares%20Nascimento.pdf) |
+| **4** | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
+| **5** | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
+| **6** | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
+| **7** | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
+| **8** | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
+| **9** | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
+| **10** | [Título do artigo] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [Link] |
 
----
-
-6. Resumo dos Artigos Lidos
+## 6. Resumo dos Artigos Lidos
 
 ## Artigo 1 – Sistema de Agendamento Online para uma Barbearia
 
-**Autores:** João Augusto de Castro Cruz e Pedro Henrique da Silva Santos
-
-**Ano:** 2025
-
-**Base de dados:** Repositório Institucional do Instituto Federal de Brasília (RI-IFB)
-
-**Link:** https://repositorio.ifb.edu.br/bitstreams/d7d0cb44-c8ef-4925-bb5c-008c2bf770cf/download
+**Autores:** João Augusto de Castro Cruz e Pedro Henrique da Silva Santos  
+**Ano:** 2025  
+**Base de dados:** Repositório Institucional do Instituto Federal de Brasília (RI-IFB)  
+**Link:** https://repositorio.ifb.edu.br/bitstreams/d7d0cb44-c8ef-4925-bb5c-008c2bf770cf/download  
 
 ### Objetivo
 Desenvolver e implementar um sistema web de agendamento online para uma barbearia que simplifique o processo de marcação de horários, elimine conflitos de agenda causados pelo método manual e melhore a gestão do tempo e do atendimento tanto para os clientes quanto para os profissionais.
@@ -113,13 +86,10 @@ O trabalho fornece uma referência direta de Engenharia de Software aplicável a
 
 ## Artigo 2 – Empreendedorismo em Barbearias: Uma Análise dos Processos de Inovação para Melhoria do Atendimento ao Cliente
 
-**Autores:** Jonatas da Mota Sandes e Edi Carlos de Oliveira
-
-**Ano:** 2023
-
-**Base de dados:** Revista Ágora / Google Académico (ISSN: 2237-9010)
-
-**Link:** https://www.periodicos.unc.br/index.php/agora/article/view/3735/2075
+**Autores:** Jonatas da Mota Sandes e Edi Carlos de Oliveira  
+**Ano:** 2023  
+**Base de dados:** Revista Ágora / Google Acadêmico (ISSN: 2237-9010)  
+**Link:** https://www.periodicos.unc.br/index.php/agora/article/view/3735/2075  
 
 ### Objetivo
 Analisar como os processos de inovação tecnológica e diferenciação de serviços impactam o atendimento e a gestão em barbearias modernas (barbershops).
@@ -137,19 +107,16 @@ Justifica os requisitos de usabilidade e a inclusão de lembretes/canais diretos
 
 ## Artigo 3 – BeautyApp: Aplicativo para Agendamento de Serviços de Beleza
 
-**Autores:** Talles Suares Nascimento
-
-**Ano:** 2023
-
-**Base de dados:** Repositório Institucional do Instituto Federal de Goiás (RI-IFG)
-
-**Link:** https://repositorio.ifg.edu.br/bitstream/prefix/1813/1/tcc_%20Talles%20Suares%20Nascimento.pdf
+**Autores:** Talles Suares Nascimento  
+**Ano:** 2023  
+**Base de dados:** Repositório Institucional do Instituto Federal de Goiás (RI-IFG)  
+**Link:** https://repositorio.ifg.edu.br/bitstream/prefix/1813/1/tcc_%20Talles%20Suares%20Nascimento.pdf  
 
 ### Objetivo
 Projetar e implementar um aplicativo focado no agendamento de serviços de beleza e estética, visando otimizar o tempo de atendimento, organizar os horários dos profissionais e possibilitar o acompanhamento do faturamento do estabelecimento.
 
 ### Metodologia
-Pesquisa aplicada orientada ao desenvolvimento tecnológico utilizando a metodologia ágil Scrum. A modelagem de requisitos e diagramas foi realizada com o Lucidchart. A arquitetura utilizou Firebase no back-end para persistência e autenticação em tempo real e Flutter no front-end para a interface mobile/web.
+Pesquisa aplicada orientada ao desenvolvimento tecnológico utilizando a metodologia ágil Scrum. A modelagem de requisitos e diagramas foi realizada com o Lucidchart. A arquitetura utilizou Firebase no back-end para persistência e autenticação em tempo real e Flutter no front-end para la interface mobile/web.
 
 ### Principais Resultados
 O aplicativo provou ser simples e intuitivo para os clientes ao garantir horários de atendimento sem filas de espera, além de fornecer aos profissionais uma visão clara da rotina de trabalho diária/mensal e um controle financeiro do faturamento acumulado.
@@ -161,13 +128,10 @@ Serve como modelo de referência arquitetural para a integração entre o módul
 
 ## Artigo 4 – Sistemas de agendamento para barbearias: o papel dos sistemas de agendamento na melhoria da experiência do cliente em barbearias[cite: 1]
 
-**Autores:** Matheus V. L. Freitas, Paulo R. Toledo Junior, Rogério L. S. Oliveira[cite: 1]
-
-**Ano:** 2023[cite: 1]
-
-**Base de dados:** RIC - Repositório Institucional do Centro Paula Souza (VII Simpósio de Tecnologia da Fatec Jales)[cite: 1]
-
-**Link:** https://ric.cps.sp.gov.br/handle/123456789/21484
+**Autores:** Matheus V. L. Freitas, Paulo R. Toledo Junior, Rogério L. S. Oliveira[cite: 1]  
+**Ano:** 2023[cite: 1]  
+**Base de dados:** RIC - Repositório Institucional do Centro Paula Souza (VII Simpósio de Tecnologia da Fatec Jales)[cite: 1]  
+**Link:** https://ric.cps.sp.gov.br/handle/123456789/21484  
 
 ### Objetivo
 Desenvolver um sistema web gratuito voltado a agilizar, otimizar e automatizar os processos de agendamento de horários em barbearias e salões de beleza, visando reduzir o tempo de espera, aprimorar a gestão de portfólios e proporcionar maior comodidade e satisfação tanto para os clientes quanto para os profissionais[cite: 1, 2].
@@ -183,12 +147,8 @@ Serve como uma excelente referência empírica e arquitetural para o Agenda.Ai B
 
 ---
 
-## Artigos 4 a 10
+*(Artigos 5 a 10: Repetir a mesma estrutura acima para os demais artigos selecionados)*
 
-> Repetir a mesma estrutura acima para os demais artigos selecionados.
+## 7. Considerações Finais
 
----
-
-# 7. Considerações Finais
-
-[Apresentar uma breve conclusão sobre a revisão sistemática, destacando os principais conhecimentos encontrados e sua importância para o desenvolvimento do projeto.
+[Apresentar uma breve conclusão sobre a revisão sistemática, destacando os principais conhecimentos encontrados e sua importância para o desenvolvimento do projeto.]
