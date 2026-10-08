@@ -15,7 +15,6 @@ O Projeto Agenda.Ai Barber tem como objetivo o desenvolvimento de um sistema de 
 | Base de Dados | String de Busca | Quantidade de Resultados |
 | :--- | :--- | :--- |
 | Google Acadêmico | `("sistema de agendamento" OR "marcação de horários" OR "plataforma de reservas") AND (barbearia OR barbershop)` | ~54 |
-| Google Acadêmico | `("software de barbearia" OR "aplicativo para barbearia" OR "sistema de gerenciamento de barbearia" OR "sistema de gestão para barbearia") AND (barbearia OR barbershop)` | ~0 |
 | Google Acadêmico | `("gestão de dados" OR "gerenciamento de dados") AND (barbearia OR "serviços de barbearia") AND (clientes OR profissionais OR serviços OR agendamentos) AND ("banco de dados" OR "sistema de informação")` | ~20 |
 | Google Acadêmico | `("desenvolvimento web" OR "interface web" OR HTML OR CSS) AND ("sistema de agendamento" OR "marcação de horários")` | ~852 |
 | Google Acadêmico | `("HTML5" OR "CSS3" OR "JavaScript") AND "sistema de agendamento" AND barbearia)` | ~19 |
